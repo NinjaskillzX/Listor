@@ -1,0 +1,35 @@
+body {
+    background-color: black;
+    text-align: left;
+    list-style-position: inside;
+}
+
+.border {
+    background-color: red;
+    padding: 10px;
+    border-radius: 5px;
+}
+
+h1 {
+    color: white;
+}
+
+h2 {
+    color: antiquewhite;
+}
+
+ul {
+    color: red;
+    list-style-type: upper-roman;
+}
+
+ol {
+    color: blueviolet;
+    list-style-type: upper-roman;
+}
+
+ul ul {
+    color: aqua;
+    list-style-type: circle;
+    text-align: justify;
+}
